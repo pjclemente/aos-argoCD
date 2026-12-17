@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/jcilleror/aos-argoCD.git
+    repoURL: https://github.com/pjclemente/aos-argoCD.git
     targetRevision: main
     path: manifests
   destination:
